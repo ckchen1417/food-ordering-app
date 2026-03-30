@@ -1,0 +1,186 @@
+import { FoodItem, Category } from '@/types';
+
+export const FOOD_ITEMS: FoodItem[] = [
+  // Starters
+  {
+    id: 's1',
+    name: 'Crispy Calamari',
+    description: 'Golden fried squid rings served with marinara sauce and lemon wedges',
+    price: 12.99,
+    category: 'starter',
+    image: '🦑',
+    popular: true,
+  },
+  {
+    id: 's2',
+    name: 'Bruschetta Pomodoro',
+    description: 'Toasted bread topped with fresh tomatoes, basil, garlic, and extra virgin olive oil',
+    price: 9.99,
+    category: 'starter',
+    image: '🍅',
+    vegetarian: true,
+  },
+  {
+    id: 's3',
+    name: 'Chicken Wings',
+    description: 'Spicy buffalo wings served with ranch dressing and celery sticks',
+    price: 11.99,
+    category: 'starter',
+    image: '🍗',
+    popular: true,
+  },
+  {
+    id: 's4',
+    name: 'Soup of the Day',
+    description: 'Ask your server for today\'s selection - creamy and comforting',
+    price: 7.99,
+    category: 'starter',
+    image: '🍲',
+    vegetarian: true,
+  },
+
+  // Main Courses
+  {
+    id: 'm1',
+    name: 'Grilled Salmon',
+    description: 'Fresh Atlantic salmon with asparagus and lemon butter sauce',
+    price: 24.99,
+    category: 'main',
+    image: '🐟',
+    popular: true,
+  },
+  {
+    id: 'm2',
+    name: 'Ribeye Steak',
+    description: '12oz premium steak cooked to perfection with garlic mashed potatoes',
+    price: 32.99,
+    category: 'main',
+    image: '🥩',
+    popular: true,
+  },
+  {
+    id: 'm3',
+    name: 'Margherita Pizza',
+    description: 'Classic pizza with fresh mozzarella, tomatoes, and basil on thin crust',
+    price: 16.99,
+    category: 'main',
+    image: '🍕',
+    vegetarian: true,
+  },
+  {
+    id: 'm4',
+    name: 'Chicken Parmesan',
+    description: 'Breaded chicken breast topped with marinara and melted mozzarella',
+    price: 19.99,
+    category: 'main',
+    image: '🍗',
+  },
+  {
+    id: 'm5',
+    name: 'Vegetable Stir Fry',
+    description: 'Fresh seasonal vegetables in a savory ginger soy sauce with tofu',
+    price: 17.99,
+    category: 'main',
+    image: '🥘',
+    vegetarian: true,
+  },
+  {
+    id: 'm6',
+    name: 'Pasta Carbonara',
+    description: 'Creamy pasta with pancetta, egg, parmesan, and black pepper',
+    price: 18.99,
+    category: 'main',
+    image: '🍝',
+  },
+
+  // Side Dishes
+  {
+    id: 'sd1',
+    name: 'French Fries',
+    description: 'Crispy golden fries with sea salt',
+    price: 4.99,
+    category: 'side',
+    image: '🍟',
+    popular: true,
+  },
+  {
+    id: 'sd2',
+    name: 'Garlic Mashed Potatoes',
+    description: 'Creamy mashed potatoes with roasted garlic and herbs',
+    price: 5.99,
+    category: 'side',
+    image: '🥔',
+    vegetarian: true,
+  },
+  {
+    id: 'sd3',
+    name: 'Grilled Vegetables',
+    description: 'Seasonal vegetables grilled with olive oil and herbs',
+    price: 6.99,
+    category: 'side',
+    image: '🥦',
+    vegetarian: true,
+  },
+  {
+    id: 'sd4',
+    name: 'Coleslaw',
+    description: 'Fresh cabbage slaw with creamy dressing',
+    price: 3.99,
+    category: 'side',
+    image: '🥗',
+    vegetarian: true,
+  },
+
+  // Beverages
+  {
+    id: 'b1',
+    name: 'Fresh Lemonade',
+    description: 'Homemade lemonade with fresh lemons and mint',
+    price: 4.99,
+    category: 'beverage',
+    image: '🍋',
+    vegetarian: true,
+  },
+  {
+    id: 'b2',
+    name: 'Iced Coffee',
+    description: 'Cold brew coffee served over ice with your choice of milk',
+    price: 5.49,
+    category: 'beverage',
+    image: '☕',
+  },
+  {
+    id: 'b3',
+    name: 'Fresh Orange Juice',
+    description: 'Squeezed fresh daily',
+    price: 4.49,
+    category: 'beverage',
+    image: '🍊',
+    vegetarian: true,
+  },
+  {
+    id: 'b4',
+    name: 'Sparkling Water',
+    description: 'Refreshing sparkling mineral water with lime',
+    price: 3.99,
+    category: 'beverage',
+    image: '💧',
+    vegetarian: true,
+  },
+  {
+    id: 'b5',
+    name: 'Chocolate Milkshake',
+    description: 'Rich and creamy chocolate shake topped with whipped cream',
+    price: 6.99,
+    category: 'beverage',
+    image: '🥤',
+    vegetarian: true,
+    popular: true,
+  },
+];
+
+export const getItemsByCategory = (category: Category): FoodItem[] => {
+  return FOOD_ITEMS.filter((item) => item.category === category);
+};
+
+export const getAllCategories = (): Category[] => ['starter', 'main', 'side', 'beverage'];
